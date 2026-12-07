@@ -1,7 +1,7 @@
 {
   "schema": "frontie.switch.v2",
-  "serial": 2026120117,
-  "issuedAt": "2026-12-01T19:17:02+08:00",
+  "serial": 2026120202,
+  "issuedAt": "2026-12-07T22:17:34+08:00",
   "graceDays": 0,
   "offlineGraceDays": 7,
   "modules": {
@@ -37,9 +37,9 @@
     }
   },
   "update": {
-    "version": "1.2.8",
-    "url": "https://pan.baidu.com/s/1QbUUR1GPODE9J-q7sbWogA?pwd=vbnx",
-    "notes": "1.2.8：修复抖音/小红书图文解析面板引用下载目录标签时触发 ReferenceError 的问题；图文结果改走下载模块暴露的目录 API，解析异常与结果渲染异常分开提示。"
+    "version": "1.4.9",
+    "url": "https://pan.baidu.com/s/15irqsLDi_5pY2c9-CJ8bNA?pwd=52pj",
+    "notes": "1.4.9：UI优化，视频播放不能全屏问题进行修复"
   },
-  "sig": "Fo6mZyvbvKvnB0eIFd7em1KcSpTKIObob0O924WldozQSBb61Xz2Y8vAYEJRtxv/iOyHI9EsihaqYKY/NPy0Cg=="
+  "sig": "IsYN0LjLXD1q8HFWtk02SyWVPtocOz38iBhbKthHR3SWKKLPGCRFuByxADNKvWr2Xs+SEyVL65epye+cJXZMCQ=="
 }
